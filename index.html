@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Task Manager</h1>
+      <p>Event-Driven Programming Project</p>
+    </header>
+
+    <section class="task-form">
+      <input type="text" id="taskInput" placeholder="Enter task..." />
+
+      <select id="prioritySelect">
+        <option value="Low">Low Priority</option>
+        <option value="Medium">Medium Priority</option>
+        <option value="High">High Priority</option>
+      </select>
+
+      <input type="date" id="dueDate" />
+
+      <button id="addTaskBtn">Add Task</button>
+    </section>
+
+    <section class="controls">
+      <input type="text" id="searchInput" placeholder="Search tasks..." />
+
+      <select id="filterSelect">
+        <option value="all">All Tasks</option>
+        <option value="completed">Completed</option>
+        <option value="pending">Pending</option>
+      </select>
+
+      <button id="clearCompletedBtn">Clear Completed</button>
+    </section>
+
+    <section class="stats">
+      <div>Total: <span id="totalTasks">0</span></div>
+      <div>Completed: <span id="completedTasks">0</span></div>
+      <div>Pending: <span id="pendingTasks">0</span></div>
+    </section>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
